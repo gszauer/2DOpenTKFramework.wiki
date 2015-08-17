@@ -8,6 +8,6 @@
     * Keyboard
     * Joystick
   * SoundManager
-* Best practice
-* Practice
-* Simple "Game"
+* Game structure
+  * Practice
+  * Simple "Game"
