@@ -1,7 +1,7 @@
 * Introduction
 * Singletons
 * Managers
-  * [GraphicsManager](/wiki/GraphicsManager)
+  * [GraphicsManager](/gszauer/wiki/GraphicsManager)
   * TextureManager
   * InputManager
     * Mouse
