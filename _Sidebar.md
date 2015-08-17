@@ -9,5 +9,5 @@
     * Joystick
   * SoundManager
 * Best practice
-* Simple "Game"
 * Practice
+* Simple "Game"
