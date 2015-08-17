@@ -1,4 +1,4 @@
 Introduction
-* Singletons
-* Managers
-* * GraphicsManager
+1. Singletons
+2. Managers
+.. 1. GraphicsManager
