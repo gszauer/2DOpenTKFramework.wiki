@@ -1,9 +1,12 @@
-1. First ordered list item
-2. Another item
-⋅⋅* Unordered sub-list. 
-
-
-Introduction
-Singletons
- Managers
-GraphicsManager
+* Introduction
+* Singletons
+* Managers
+  * GraphicsManager
+  * TextureManager
+  * InputManager
+    * Mouse
+    * Keyboard
+    * Joystick
+  * SoundManager
+* Best practice
+* Simple "Game"
