@@ -18,11 +18,11 @@ Make a new static variable, let's call it ```currentRotation``` intially set it 
 #Robot Pieces
 Use the following for your bitmap source coordinates when drawing the robot assembled:
 
-* **Body**: left 128, top 0, right 128, bottom 128
-* **Head**: left 0, top 64, right 64, bottom 64  
-* **Leg/Arm**: left 64, top 0, right 64, bottom 64   
-* **Bicep**: left 64, top 64, right 64, bottom 64   
-* **Hand**: left 0, top 0, right 64, bottom 64    
+* **Body**: left 128, top 0, width 128, height 128
+* **Head**: left 0, top 64, width 64, height 64  
+* **Leg/Arm**: left 64, top 0, width 64, height 64   
+* **Bicep**: left 64, top 64, width 64, height 64   
+* **Hand**: left 0, top 0, width 64, height 64    
 
 #Draw the Robot
 Follow the below directions to draw the robot once piece at a time. I included a screen shot with every step for a reason, this is tricky, Draw one bit, and confirm that you see it rendered as expected!
