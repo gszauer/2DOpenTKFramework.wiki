@@ -3,7 +3,7 @@
 * Managers
   * [GraphicsManager](https://github.com/gszauer/2DOpenTKFramework/wiki/GraphicsManager)
   * [TextureManager](https://github.com/gszauer/2DOpenTKFramework/wiki/TextureManager)
-    * Practice
+    * [Practice](https://github.com/gszauer/2DOpenTKFramework/wiki/TexturePractice)
   * InputManager
     * Mouse
     * Keyboard
