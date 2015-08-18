@@ -2,7 +2,8 @@
 * Singletons
 * Managers
   * [GraphicsManager](https://github.com/gszauer/2DOpenTKFramework/wiki/GraphicsManager)
-  * TextureManager
+  * [TextureManager](https://github.com/gszauer/2DOpenTKFramework/wiki/TextureManager)
+    * Practice
   * InputManager
     * Mouse
     * Keyboard
