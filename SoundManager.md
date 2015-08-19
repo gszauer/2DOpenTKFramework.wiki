@@ -70,7 +70,7 @@ public static void Initialize(object sender, EventArgs e) {
 
 And of course, when we call load we also call unload
 
-``
+```
 public static void Shutdown(object sender, EventArgs e) {
     SoundManager.Instance.UnloadSound(sound1);
     SoundManager.Instance.UnloadSound(sound2);
