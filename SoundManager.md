@@ -41,7 +41,7 @@ public static void Shutdown(object sender, EventArgs e) {
 ```
 
 #Load and Unload
-[Download this](TODO) sound pack. Unzip into a folder names ```Assets``` next ot the visual studio solution (.sln) file. Make sure the working directory for your project is set properly.
+[Download this](https://dl.dropboxusercontent.com/u/48598159/SoundAssets.zip) sound pack. Unzip into a folder names ```Assets``` next ot the visual studio solution (.sln) file. Make sure the working directory for your project is set properly.
 
 We can load a sound using the ```LoadMp3``` and ```LoadWav``` functions of the ```SoundManager```. The signatures of these functions look like this:
 
