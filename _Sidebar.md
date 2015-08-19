@@ -8,7 +8,7 @@
     * Mouse
     * Keyboard
     * Joystick
-  * SoundManager
+  * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
 * Game structure
   * Practice
   * Simple "Game"
