@@ -10,5 +10,3 @@
     * Joystick
   * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
 * [Game structure](https://github.com/gszauer/2DOpenTKFramework/wiki/GameStructure)
-  * Practice
-  * Simple "Game"
