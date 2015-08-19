@@ -47,4 +47,4 @@ How does it work? When an asset (texture or sound) is loaded we first check to s
 For every asset load, the asset must be unloaded. If you forget to do so, the framework will warn you (in debug mode only)
 
 #Internals
-**TextureManager** is the simplest, most straight forward manager to read trough. I've added extensive comments to the class. Try browsing this file for a bit, see if you can build up a mental model of how it works.
+**TextureManager** is the simplest, most straight forward manager to read trough. I've added extensive comments to the class. Try browsing [TextureManager.cs](https://github.com/gszauer/2DOpenTKFramework/blob/master/2DFramework/Framework/TextureManager.cs) for a bit, see if you can build up a mental model of how it works.
