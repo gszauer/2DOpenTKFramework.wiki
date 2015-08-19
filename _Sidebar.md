@@ -1,5 +1,5 @@
 * Introduction
-* Singletons
+* [Singletons](https://github.com/gszauer/2DOpenTKFramework/wiki/Singletons)
 * Managers
   * [GraphicsManager](https://github.com/gszauer/2DOpenTKFramework/wiki/GraphicsManager)
   * [TextureManager](https://github.com/gszauer/2DOpenTKFramework/wiki/TextureManager)
