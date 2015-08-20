@@ -58,6 +58,7 @@ public static void Initialize(object sender, EventArgs e) {
 }
 
 public static void Update(object sender, FrameEventArgs e) {
+    InputManager.Instance.Update();
     Game.Instance.Update((float)e.Time);
 }
 
