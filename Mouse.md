@@ -52,7 +52,7 @@ Not important for this project, but when you are working on your game, it's a go
 using OpenTK.Input;
 ```
 
-to your using block, to get access to the mouse, keyboard and joystick button enumerations. Add that using block to any file that checks for input!
+to your using block, to get access to the mouse, keyboard and joystick button enumerations without having to fully qualify them. Add that using block to any file that checks for input!
 
 #Example application
 All of the above methods are pretty self explanatory, i don't think we need to go trough them in any more detail. Let's try to build a sample application, to demonstrate some of this functionality. What will the application do?
