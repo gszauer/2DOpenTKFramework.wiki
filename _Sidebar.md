@@ -5,7 +5,7 @@
   * [TextureManager](https://github.com/gszauer/2DOpenTKFramework/wiki/TextureManager)
     * [Practice](https://github.com/gszauer/2DOpenTKFramework/wiki/TexturePractice)
   * [InputManager](https://github.com/gszauer/2DOpenTKFramework/wiki/InputManager)
-    * Mouse
+    * [Mouse](https://github.com/gszauer/2DOpenTKFramework/wiki/Mouse)
     * Keyboard
     * Joystick
   * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
