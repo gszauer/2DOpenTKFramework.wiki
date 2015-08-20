@@ -52,6 +52,8 @@ All of the above methods are pretty self explanatory, i don't think we need to g
 * Show the mouse delta movement on screen
 * Toggle centering the mouse to the screen with a left click
 
+[Here](https://dl.dropboxusercontent.com/u/48598159/MouseExample.zip) is my exe file to give you an idea of how it works, check it out if you want to.
+
 Lets get started, draw a string to screen that displays the mouses X and Y positons, the string can be anywhere. Your app should look like this:
 
 ![Mouse1](https://dl.dropboxusercontent.com/u/48598159/mouse_sample_1.png)
@@ -73,3 +75,5 @@ mouseIsCentered = !mouseIsCentered;
 Running the application now, every time you click on the screen the last string we printed should change. MAKE SURE that every time you click on the window this changes before moving on! Lets add some functionality next. After the if statement that sets the mouse centered lets add another if statement.
 
 In Update still, if ```mouseIsCentered``` is true call the ```CenterMouse``` function of the input manager. You should now be able to toggle a centered mouse. If you set it to true the mouse will be centered to the window at all times.
+
+If you are having trouble with the code, or are just curious, check out my [Program.cs](https://gist.github.com/gszauer/5c7c33670809019028de) file
