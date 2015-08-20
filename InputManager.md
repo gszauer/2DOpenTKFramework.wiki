@@ -57,4 +57,34 @@ public static void Shutdown(object sender, EventArgs e) {
 }
 ```
 
+#Graphics
+One last thing, let's also initialize the graphics manager here to allow us to print text to the game window
+
+```
+public static void Initialize(object sender, EventArgs e) {
+    GraphicsManager.Instance.Initialize(Window);
+    InputManager.Instance.Initialize(Window);
+}
+
+public static void Update(object sender, FrameEventArgs e) {
+    InputManager.Instance.Update();
+}
+
+public static void Render(object sender, FrameEventArgs e) {
+    GraphicsManager.Instance.ClearScreen(Color.CadetBlue);
+
+    // RENDER MOUSE THINGS
+
+    int FPS = System.Convert.ToInt32(1.0 / e.Time);
+    GraphicsManager.Instance.DrawString("FPS: " + FPS, new PointF(5, 5), Color.Black);
+    GraphicsManager.Instance.DrawString("FPS: " + FPS, new PointF(4, 4), Color.White);
+
+    GraphicsManager.Instance.SwapBuffers();
+}
+
+public static void Shutdown(object sender, EventArgs e) {
+    InputManager.Instance.Shutdown();
+    GraphicsManager.Instance.Shutdown();
+}
+```
 That's it. You are now ready to explore the inner workings of how each input device works
