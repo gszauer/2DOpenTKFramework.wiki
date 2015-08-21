@@ -6,7 +6,7 @@
     * [Practice](https://github.com/gszauer/2DOpenTKFramework/wiki/TexturePractice)
   * [InputManager](https://github.com/gszauer/2DOpenTKFramework/wiki/InputManager)
     * [Mouse](https://github.com/gszauer/2DOpenTKFramework/wiki/Mouse)
-    * Keyboard
+    * [Keyboard](https://github.com/gszauer/2DOpenTKFramework/wiki/Keyboard)
     * Joystick
   * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
 * [Game structure](https://github.com/gszauer/2DOpenTKFramework/wiki/GameStructure)
