@@ -112,3 +112,24 @@ public bool RightReleased(int padNum) {
 ```
 
 #Checking joystick states
+You can check the values of the left and right stick with the following methods
+
+```
+public float LeftStickX(int padNum) {
+public float LeftStickY(int padNum) {
+public PointF LeftStick(int padNum) {
+public float RightStickX(int padNum) {
+public float RightStickY(int padNum) {
+public PointF RightStick(int padNum) {
+```
+
+The center point of an axis is 0.0, all the way to the left or up is -1.0 and al the way to the right or down is 1.0.
+
+All joysticks have what we call a dead zone. Very close to the 0.0 mark, maybe even up to 0.1 the value returned is inaccurate, this is due to hardware accuracy. To make up for this we introduce a "Dead Zone", this allows us to ignore values below a certain threshold.
+
+You can get and set a specific controllers deadzone with these functions:
+
+```
+public float GetDeadzone(int controllerNum) {
+public void SetDeadzone(int controller, float value) {
+```
