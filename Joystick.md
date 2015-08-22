@@ -133,3 +133,67 @@ You can get and set a specific controllers deadzone with these functions:
 public float GetDeadzone(int controllerNum) {
 public void SetDeadzone(int controller, float value) {
 ```
+
+#Mapping
+You can configure manual mapping for a joystick with the ```InputManager.ControllerMapping``` class. To get an instance of this class use the following method
+
+```
+public ControllerMapping GetMapping(int joyNum) {
+```
+
+Like so
+
+```
+ControllerMapping control1Map = GetMapping(1);
+```
+
+This has a getter and setter for each defined button, use like so:
+
+```
+ControllerMapping control1Map = GetMapping(1);
+control1Map.A = JoystickButton.Button1;
+```
+
+Now the question becomes, which button is button1? How do we actually get the key for a button that was pressed? Well, there is a nifty helper function for this:
+
+```
+public bool GetButton(int joystick, ref JoystickButton button) {
+public bool GetAxis(int joystick, JoystickAxis axis) {
+```
+
+```GetButton``` will return true if a button on the specified joystick was pressed, if so, it will fill the button out into the reference that was passed in. ```GetAxis``` works the same way.
+
+Here is an example of how mapping could be used
+
+```
+// Just pseudo code
+public void Update(float dt) {
+	InputManager i = InputManager.Instance;
+	GraphicsManager g = GraphicsManager.Instance;
+	
+	// Don't update game if no controller is present
+	if (!i.IsConnected(0)) {
+		g.DrawString("Please connect game pad", new Point(), Color.Red);
+	}
+	// If A hasn't been mapped yet, map it
+	else if (!i.HasAButton(i)) {
+		g.DrawString("Controller format unknown, press button you want to use for jumping (A button)", new Point(), Color.Red);
+		JoystickButton newAButton = JoystickButton.Button1; // Some default
+		
+		// Waiting for button to be pressed
+		if (i.GetButton(newAButton, ref newAButton)) {
+			// If we made it in here, some button was pressed
+			GetMapping(0).A = newAButton;
+		}
+	}
+	// We have a controller, and A is mapped
+	else {
+		if (i.APressed(0)) {
+			gameCharacter.DoJump(dt); // Do aomw work
+		}
+	}
+}
+```
+
+#Putting it all together
+Lets build a quick application where we will have a red square on screen, using the joystick will move the square around, and pressing an action button will change it's color. [Here](TODO) is my example of how this should work. If you think you can figure it out on your own, give it a go; otherwise read on.
