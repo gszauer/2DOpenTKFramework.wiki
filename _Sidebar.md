@@ -7,6 +7,7 @@
   * [InputManager](https://github.com/gszauer/2DOpenTKFramework/wiki/InputManager)
     * [Mouse](https://github.com/gszauer/2DOpenTKFramework/wiki/Mouse)
     * [Keyboard](https://github.com/gszauer/2DOpenTKFramework/wiki/Keyboard)
-    * Joystick
+    * [Joystick](https://github.com/gszauer/2DOpenTKFramework/wiki/Joystick)
+      * Example
   * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
 * [Game structure](https://github.com/gszauer/2DOpenTKFramework/wiki/GameStructure)
