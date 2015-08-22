@@ -180,7 +180,8 @@ public void Update(float dt) {
 		g.DrawString("Controller format unknown, press button you want to use for jumping (A button)", new Point(), Color.Red);
 		JoystickButton newAButton = JoystickButton.Button1; // Some default
 		
-		// Waiting for button to be pressed
+		// Waiting for button to be pressed, with no loop. This if will
+		// not block the update method
 		if (i.GetButton(newAButton, ref newAButton)) {
 			// If we made it in here, some button was pressed
 			GetMapping(0).A = newAButton;
@@ -194,6 +195,3 @@ public void Update(float dt) {
 	}
 }
 ```
-
-#Putting it all together
-Lets build a quick application where we will have a red square on screen, using the joystick will move the square around, and pressing an action button will change it's color. [Here](TODO) is my example of how this should work. If you think you can figure it out on your own, give it a go; otherwise read on.
