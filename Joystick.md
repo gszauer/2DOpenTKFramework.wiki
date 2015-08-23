@@ -14,7 +14,7 @@ Our framework takes the gamepad approach, we have an easy to use API for re-mapp
 
 The API supports up to 4 controllers. Almost all functions take a controller id, this is a number from 0 to 3.
 
-// TODO: Discuss button enum
+All joystick buttons are represented using the [OpenTK.Input.JoystickButton](http://www.opentk.com/files/doc/namespace_open_t_k_1_1_input.html#a54204a11d897164a26ceff29ee03f3d3) enum, axis are represented with the [OpenTK.Input.JoystickAxis](http://www.opentk.com/files/doc/namespace_open_t_k_1_1_input.html#ab565c2e944f2be911b6b39e1d5ee4fda) enum. The ```Input``` manager class has a public inner class called ```InputManager.ControllerMapping``` which has a hard definition for each button, i suggest taking a peek at the source code to see it's capabilities.
 
 #Controller Info
 There are a few utility methods to gather information about the currently connected controllers:
@@ -157,11 +157,13 @@ control1Map.A = JoystickButton.Button1;
 Now the question becomes, which button is button1? How do we actually get the key for a button that was pressed? Well, there is a nifty helper function for this:
 
 ```
-public bool GetButton(int joystick, ref JoystickButton button) {
-public bool GetAxis(int joystick, JoystickAxis axis) {
+public bool GetButton(int joystick, ref JoystickButton button,  params JoystickButton[] excludeButtons) {
+public bool GetAxis(int joystick, JoystickAxis axis, params JoystickAxis[] excludeAxis) {
 ```
 
 ```GetButton``` will return true if a button on the specified joystick was pressed, if so, it will fill the button out into the reference that was passed in. ```GetAxis``` works the same way.
+
+The ```excludeButtons``` and ```excludeAxis``` arguments make these function have optional arguments at the end. Any value passed in as an optional argument will not return true of pressed, they are essentially a list of buttons and axis to ignore when it comes to mapping. We will see an example of these being used later.
 
 Here is an example of how mapping could be used
 
