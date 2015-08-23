@@ -51,8 +51,7 @@ public static void Render(object sender, FrameEventArgs e) {
 
 At this point you should see a red square on screen, like so:
 
-[SCREEN1](https://dl.dropboxusercontent.com/u/48598159/screen1_.PNG)
-
+![SCREEN1](https://dl.dropboxusercontent.com/u/48598159/screen1_.PNG)
 
 #Button mapping
 We don't have joystick profiles, therefore we don't know what button does what. Let's write some code to assign the action button. We could map the buttons in the **Update** function, but it will be easier to understand if we map them right in the **Render** function.
@@ -101,7 +100,7 @@ public static void Update(object sender, FrameEventArgs e) {
 
 At this point your application should look like this:
 
-[SCREEN2](https://dl.dropboxusercontent.com/u/48598159/screen2_.PNG)
+![SCREEN2](https://dl.dropboxusercontent.com/u/48598159/screen2_.PNG)
 
 After mapping the "A" button you should see the square on screen. Subsequently pressing the "A" button will change the color of the square.
 
@@ -144,7 +143,7 @@ public static void Render(object sender, FrameEventArgs e) {
 
 At this point, your application should look like this:
 
-[SCREEN3](https://dl.dropboxusercontent.com/u/48598159/screen3_.PNG)
+![SCREEN3](https://dl.dropboxusercontent.com/u/48598159/screen3_.PNG)
 
 #Axis mapping
 Let's map the left X and Y axis, and make them responsible for moving the square around on screen. This is going to be very similar to the button mapping code, in that we're going to put the mapping in the **Render** function, and the game related logic in the **Update** function.
