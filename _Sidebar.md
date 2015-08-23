@@ -8,6 +8,6 @@
     * [Mouse](https://github.com/gszauer/2DOpenTKFramework/wiki/Mouse)
     * [Keyboard](https://github.com/gszauer/2DOpenTKFramework/wiki/Keyboard)
     * [Joystick](https://github.com/gszauer/2DOpenTKFramework/wiki/Joystick)
-      * Example
+      * [Example](https://github.com/gszauer/2DOpenTKFramework/wiki/Joystick-Example)
   * [SoundManager](https://github.com/gszauer/2DOpenTKFramework/wiki/SoundManager)
 * [Game structure](https://github.com/gszauer/2DOpenTKFramework/wiki/GameStructure)
