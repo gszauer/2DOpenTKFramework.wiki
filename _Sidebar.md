@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](https://github.com/gszauer/2DOpenTKFramework/wiki)
 * [Singletons](https://github.com/gszauer/2DOpenTKFramework/wiki/Singletons)
 * [Managers](https://github.com/gszauer/2DOpenTKFramework/wiki/Managers)
   * [GraphicsManager](https://github.com/gszauer/2DOpenTKFramework/wiki/GraphicsManager)
