@@ -1,4 +1,4 @@
-#Singletons
+# Singletons
 The **2DOpenTKFramework** utilizes the Singleton [Design Pattern](https://en.wikipedia.org/wiki/Software_design_pattern). Design patterns are, by principle, well-thought out solutions to common programming problems. Many programmers have encountered these problems before, and have used these "solutions" to remedy them. If you encounter these problems, why recreate a solution when you can use an already proven answer?
 
 What problem are we trying to solve?
